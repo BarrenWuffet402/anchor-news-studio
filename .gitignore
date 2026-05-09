@@ -1,0 +1,5 @@
+.env
+outputs/
+stored-videos/
+node_modules/
+.DS_Store
