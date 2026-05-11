@@ -1,23 +1,17 @@
 {
-  "name": "anchor-video-agent-test",
-  "version": "0.1.0",
+  "name": "sofus",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Small API test harness for Anchor-style avatar video plus Seedance b-roll generation.",
+  "description": "Sofus — private video player with Cloudflare R2 storage.",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/server.js",
-    "dry-run": "node src/run.js --dry-run",
-    "generate": "node src/run.js",
-    "heygen:agent": "node src/heygen-agent.js",
-    "heygen:group": "node src/heygen-group.js",
-    "heygen:voices": "node src/heygen-voices.js",
-    "heygen:poll": "node src/heygen-poll.js",
-    "seedance": "node src/seedance.js"
+    "upload": "node scripts/upload.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.95.1"
+    "@aws-sdk/client-s3": "^3.787.0",
+    "@aws-sdk/s3-request-presigner": "^3.787.0"
   }
 }

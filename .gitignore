@@ -1,5 +1,6 @@
 .env
-outputs/
-stored-videos/
 node_modules/
+stored-videos/
+outputs/
 .DS_Store
+.vercel/
